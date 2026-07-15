@@ -1,0 +1,6 @@
+{
+  "name": "Color Dodge",
+  "description": "An addictive, modern neon game. Dodge red balls, collect green balls for points, and grab blue balls for a speed boost!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
